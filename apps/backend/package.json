@@ -1,0 +1,31 @@
+{
+  "name": "@agentic-chess/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "rebuild-sqlite": "node -e \"require('better-sqlite3')\" 2>/dev/null || (cd ../../node_modules/.pnpm/better-sqlite3@12.9.0/node_modules/better-sqlite3 && npm run build-release)"
+  },
+  "dependencies": {
+    "@agentic-chess/shared": "workspace:*",
+    "@fastify/cors": "^10.0.1",
+    "better-sqlite3": "^12.9.0",
+    "chess.js": "^1.0.0-beta.8",
+    "dotenv": "^16.4.5",
+    "drizzle-orm": "^0.45.2",
+    "fastify": "^5.1.0",
+    "openai": "^4.73.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.9.0",
+    "drizzle-kit": "^0.31.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

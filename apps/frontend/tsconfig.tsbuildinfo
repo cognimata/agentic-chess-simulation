@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/api/client.ts","./src/components/Board.tsx","./src/components/GameControls.tsx","./src/components/ModelSelector.tsx","./src/components/MoveHistory.tsx","./src/components/ThinkingPanel.tsx","./src/hooks/useGameLoop.ts","./vite.config.ts"],"version":"5.9.3"}
